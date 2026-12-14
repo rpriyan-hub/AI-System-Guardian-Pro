@@ -1,0 +1,12 @@
+[theme]
+# Only the accent colour is fixed. Light/dark follows your system setting and can be
+# switched in the app via the top-right menu (three dots) > Settings > Theme.
+primaryColor = "#2563eb"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Keeps uploads reasonable; the app also checks file size itself.
+maxUploadSize = 50
